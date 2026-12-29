@@ -236,7 +236,7 @@ export default function Budgets() {
       <TabsContent value="categories" className="space-y-4">
         <BudgetCategories />
       </TabsContent>
-      <p className="mt-8 text-center text-xs text-muted-foreground">Version v.3.0.1</p>
+      <p className="mt-8 text-center text-xs text-muted-foreground">Version v.3.0.2</p>
     </Tabs>
   );
 }
