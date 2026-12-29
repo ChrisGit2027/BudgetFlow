@@ -1,0 +1,1 @@
+var e=e=>(e.subcategory||``).trim().toLowerCase()!==`savings`||(e.main_type||``).toUpperCase().includes(`SAVINGS`)?!1:(e.date||``).slice(0,10)>=`2026-01-01`;export{e as t};
